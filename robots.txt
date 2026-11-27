@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nowhereman901.github.io/afclean-site/sitemap.xml
