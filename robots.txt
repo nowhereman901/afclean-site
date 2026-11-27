@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nowhereman901.github.io/afclean-site/sitemap.xml
+Sitemap: https://afclean-site.netlify.app/sitemap.xml
