@@ -211,6 +211,14 @@
   .float{position:fixed;left:16px;bottom:16px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
   .float svg{width:30px;height:30px;color:#fff}
 </style>
+<!-- Google tag (gtag.js) - Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18611377836"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18611377836');
+</script>
 </head>
 <body>
 
@@ -389,6 +397,13 @@
   // WhatsApp
   const WA = 'https://wa.me/5543996360557?text=' + encodeURIComponent('Olá! Vi o site da AF Clean e queria um orçamento.');
   document.querySelectorAll('.js-wa').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
+
+  // Conta no Google Ads cada clique no WhatsApp como "Solicitar cotação"
+  document.querySelectorAll('.js-wa').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'conversion', {
+      send_to: 'AW-18611377836/iKD6CI_GvsQdEKytzKpF', value: 1.0, currency: 'BRL', transport_type: 'beacon'
+    });
+  }));
 
   // Comparador
   document.querySelectorAll('[data-ba]').forEach(box => {
